@@ -3,7 +3,7 @@ import { canNotify, requestPermission, getPermissionState } from '../lib/notific
 import { downloadBackup, uploadBackup } from '../lib/exportImport';
 import Modal from './Modal';
 
-export default function SettingsPanel({ show, onClose, settings, onSaveSettings, onDataImported, showToast }) {
+export default function SettingsPanel({ show, onClose, settings, onSaveSettings, onDataImported, showToast, onOpenAIImport }) {
   const fileRef = useRef(null);
 
   if (!settings) return null;
@@ -84,6 +84,15 @@ export default function SettingsPanel({ show, onClose, settings, onSaveSettings,
             </div>
           </div>
         )}
+      </div>
+
+      {/* AI Import */}
+      <div className="settings-section">
+        <div className="settings-section-title">🤖 快速录入</div>
+        <button className="btn-primary full-width" onClick={onOpenAIImport}>
+          AI 帮你录入库存
+        </button>
+        <div className="settings-note">让 AI 通过对话帮你整理库存，一次性导入</div>
       </div>
 
       {/* Backup */}

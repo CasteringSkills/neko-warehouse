@@ -10,6 +10,7 @@ import DetailModal from './components/DetailModal';
 import ShoppingList from './components/ShoppingList';
 import Dashboard from './components/Dashboard';
 import SettingsPanel from './components/SettingsPanel';
+import AIImport from './components/AIImport';
 import Toast from './components/Toast';
 import './styles/global.css';
 
@@ -20,6 +21,7 @@ export default function App() {
   const [showAdd, setShowAdd] = useState(false);
   const [showDetail, setShowDetail] = useState(null);
   const [showSettings, setShowSettings] = useState(false);
+  const [showAIImport, setShowAIImport] = useState(false);
   const [filter, setFilter] = useState('all');
   const [toast, setToast] = useState(null);
 
@@ -202,6 +204,14 @@ export default function App() {
         onClose={() => setShowSettings(false)}
         settings={settings}
         onSaveSettings={saveSettings}
+        onDataImported={handleDataImported}
+        showToast={showToast}
+        onOpenAIImport={() => { setShowSettings(false); setShowAIImport(true); }}
+      />
+
+      <AIImport
+        show={showAIImport}
+        onClose={() => setShowAIImport(false)}
         onDataImported={handleDataImported}
         showToast={showToast}
       />
