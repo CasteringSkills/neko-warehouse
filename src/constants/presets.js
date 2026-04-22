@@ -1,0 +1,61 @@
+export const CATEGORIES = [
+  { id: "skincare", label: "护肤", emoji: "🧴" },
+  { id: "bath", label: "洗浴", emoji: "🛁" },
+  { id: "oral", label: "口腔", emoji: "🪥" },
+  { id: "hair", label: "头发", emoji: "💇" },
+  { id: "period", label: "经期", emoji: "🌸" },
+  { id: "other", label: "其他", emoji: "📦" },
+];
+
+export const PRESETS = {
+  skincare: [
+    { name: "洗面奶", unit: "ml", defaultQty: 150, dailyRate: 2.0, tip: "每天早晚各一泵" },
+    { name: "化妆水/爽肤水", unit: "ml", defaultQty: 200, dailyRate: 3.0, tip: "每天早晚使用" },
+    { name: "精华液", unit: "ml", defaultQty: 30, dailyRate: 0.5, tip: "每次2-3滴" },
+    { name: "面霜", unit: "g", defaultQty: 50, dailyRate: 0.8, tip: "每天早晚黄豆粒大小" },
+    { name: "眼霜", unit: "g", defaultQty: 15, dailyRate: 0.15, tip: "每次米粒大小" },
+    { name: "防晒霜", unit: "ml", defaultQty: 50, dailyRate: 1.5, tip: "每天一元硬币大小，补涂更多" },
+    { name: "面膜", unit: "个", defaultQty: 30, dailyRate: 1.0, tip: "每天一片" },
+    { name: "卸妆水/卸妆油", unit: "ml", defaultQty: 200, dailyRate: 3.0, tip: "每晚使用" },
+    { name: "A醇", unit: "ml", defaultQty: 30, dailyRate: 0.3, tip: "隔天晚上用" },
+    { name: "吸油纸", unit: "个", defaultQty: 100, dailyRate: 2.0, tip: "每天1-3张" },
+    { name: "角鲨烷面霜", unit: "g", defaultQty: 50, dailyRate: 0.8, tip: "" },
+  ],
+  bath: [
+    { name: "沐浴露", unit: "ml", defaultQty: 500, dailyRate: 8.0, tip: "每次按压2-3下" },
+    { name: "身体乳", unit: "ml", defaultQty: 300, dailyRate: 5.0, tip: "洗澡后全身涂" },
+    { name: "洗手液", unit: "ml", defaultQty: 500, dailyRate: 5.0, tip: "多人使用消耗更快" },
+    { name: "沐浴球/搓澡巾", unit: "个", defaultQty: 1, dailyRate: 0.011, tip: "约3个月换一次" },
+  ],
+  oral: [
+    { name: "牙膏", unit: "g", defaultQty: 120, dailyRate: 1.5, tip: "每天早晚各一次" },
+    { name: "牙刷", unit: "个", defaultQty: 1, dailyRate: 0.011, tip: "约3个月换一次" },
+    { name: "漱口水", unit: "ml", defaultQty: 500, dailyRate: 20.0, tip: "每次15-20ml" },
+    { name: "牙线", unit: "个", defaultQty: 50, dailyRate: 1.0, tip: "每天一根" },
+    { name: "电动牙刷头", unit: "个", defaultQty: 1, dailyRate: 0.011, tip: "约3个月换一次" },
+  ],
+  hair: [
+    { name: "洗发水", unit: "ml", defaultQty: 500, dailyRate: 7.0, tip: "长发用量更多" },
+    { name: "护发素", unit: "ml", defaultQty: 500, dailyRate: 7.0, tip: "长发用量更多" },
+    { name: "发膜", unit: "g", defaultQty: 230, dailyRate: 3.0, tip: "每周1-2次" },
+    { name: "免洗护发精油", unit: "ml", defaultQty: 100, dailyRate: 0.5, tip: "每次2-3滴" },
+    { name: "干发喷雾", unit: "ml", defaultQty: 200, dailyRate: 3.0, tip: "不洗头的日子用" },
+    { name: "染发剂", unit: "个", defaultQty: 1, dailyRate: 0.008, tip: "约4个月一次" },
+  ],
+  period: [
+    { name: "日用卫生巾", unit: "个", defaultQty: 20, dailyRate: 0.7, tip: "每月约5天" },
+    { name: "夜用卫生巾", unit: "个", defaultQty: 8, dailyRate: 0.25, tip: "经期夜晚使用" },
+    { name: "护垫", unit: "个", defaultQty: 30, dailyRate: 0.8, tip: "日常或经期前后" },
+    { name: "棉条/卫生棉条", unit: "个", defaultQty: 16, dailyRate: 0.5, tip: "经期使用" },
+    { name: "暖宝宝/热敷贴", unit: "个", defaultQty: 10, dailyRate: 0.2, tip: "经期腹痛时用" },
+  ],
+  other: [
+    { name: "棉签", unit: "个", defaultQty: 200, dailyRate: 2.0, tip: "化妆/清洁用" },
+    { name: "化妆棉", unit: "个", defaultQty: 100, dailyRate: 2.0, tip: "卸妆/拍水用" },
+    { name: "隐形眼镜", unit: "个", defaultQty: 30, dailyRate: 1.0, tip: "日抛每天一副" },
+    { name: "隐形眼镜护理液", unit: "ml", defaultQty: 360, dailyRate: 10.0, tip: "非日抛使用" },
+    { name: "纸巾", unit: "个", defaultQty: 8, dailyRate: 0.1, tip: "按包计算" },
+    { name: "衣物洗涤液", unit: "ml", defaultQty: 1000, dailyRate: 15.0, tip: "每次洗衣约30ml" },
+    { name: "消毒液", unit: "ml", defaultQty: 500, dailyRate: 3.0, tip: "" },
+  ],
+};
